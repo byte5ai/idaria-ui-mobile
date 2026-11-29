@@ -9,7 +9,7 @@ import type { AgentTexts } from './texts';
 /**
  * Agents in the UI (spec 2042 §5.3, INV-1/4): every agent shows as a name with
  * an avatar — in the picker, on its canvas and on every answer. Never a bare
- * "omadia". A `system` notice is set apart: no avatar, no agent name of its
+ * "idaria". A `system` notice is set apart: no avatar, no agent name of its
  * own, its own label and frame, so it can never be read as an agent speaking.
  */
 

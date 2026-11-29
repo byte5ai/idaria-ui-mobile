@@ -1,8 +1,8 @@
 {
-  "name": "@omadia/canvas-core",
+  "name": "@idaria/canvas-core",
   "version": "0.1.0",
   "private": true,
-  "description": "Platform-neutral Omadia canvas protocol core: protocol types, tree patching, store reducer, handshake FSM, WebSocket-injected socket client, precompiled ajv validators",
+  "description": "Platform-neutral idaria canvas protocol core: protocol types, tree patching, store reducer, handshake FSM, WebSocket-injected socket client, precompiled ajv validators",
   "type": "module",
   "main": "src/index.ts",
   "exports": {

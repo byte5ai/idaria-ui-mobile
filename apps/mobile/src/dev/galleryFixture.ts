@@ -53,7 +53,7 @@ export const galleryTree = {
             { fieldKey: 'words', label: 'Words' },
           ],
           rows: [
-            { rowKey: '1', cells: { url: '/', status: '200', title: 'Home — omadia.ai', words: '812' } },
+            { rowKey: '1', cells: { url: '/', status: '200', title: 'Home — idaria.ai', words: '812' } },
             { rowKey: '2', cells: { url: '/pricing', status: '200', title: 'Pricing', words: '430' } },
             { rowKey: '3', cells: { url: '/blog/launch', status: '301', title: 'Launch post', words: '1290' } },
           ],
@@ -74,7 +74,7 @@ export const galleryTree = {
       title: 'Controls (interactive)',
       layout: 'stack',
       children: [
-        { type: 'input', label: 'Projektname', value: 'Omadia', placeholder: 'Name eingeben' },
+        { type: 'input', label: 'Projektname', value: 'idaria', placeholder: 'Name eingeben' },
         { type: 'toggle', label: 'Benachrichtigungen', value: true, variant: 'switch' },
         {
           type: 'choice',
@@ -106,7 +106,7 @@ export const galleryTree = {
         { type: 'progress', indeterminate: true },
         {
           type: 'image',
-          src: 'https://omadia.ai/assets/sample.png',
+          src: 'https://idaria.ai/assets/sample.png',
           altText: 'Beispielbild — Fallback, falls offline',
         },
       ],

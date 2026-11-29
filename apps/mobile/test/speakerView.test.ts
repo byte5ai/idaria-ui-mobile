@@ -130,20 +130,20 @@ describe('avatarSrc / initialsOf', () => {
   it('allows https, loopback http and server-relative paths', () => {
     expect(avatarSrc('https://cdn.test/a.png', undefined)).toBe('https://cdn.test/a.png');
     expect(avatarSrc('http://127.0.0.1:3979/a.png', undefined)).toBe('http://127.0.0.1:3979/a.png');
-    expect(avatarSrc('/avatars/m.png', 'wss://omadia.test/canvas')).toBe('https://omadia.test/avatars/m.png');
-    expect(avatarSrc('/avatars/m.png', 'ws://127.0.0.1:8080/omadia-ui/canvas')).toBe('http://127.0.0.1:8080/avatars/m.png');
+    expect(avatarSrc('/avatars/m.png', 'wss://idaria.test/canvas')).toBe('https://idaria.test/avatars/m.png');
+    expect(avatarSrc('/avatars/m.png', 'ws://127.0.0.1:8080/idaria-ui/canvas')).toBe('http://127.0.0.1:8080/avatars/m.png');
   });
 
   it('drops everything else', () => {
     expect(avatarSrc('javascript:alert(1)', undefined)).toBeUndefined();
     expect(avatarSrc('http://evil.test/a.png', undefined)).toBeUndefined();
-    expect(avatarSrc('//evil.test/a.png', 'wss://omadia.test')).toBeUndefined();
+    expect(avatarSrc('//evil.test/a.png', 'wss://idaria.test')).toBeUndefined();
     expect(avatarSrc('/a.png', undefined)).toBeUndefined();
     expect(avatarSrc('https://user:pw@cdn.test/a.png', undefined)).toBeUndefined();
     expect(avatarSrc('data:image/png;base64,AAAA', undefined)).toBeUndefined();
     expect(avatarSrc('file:///etc/passwd', undefined)).toBeUndefined();
     expect(avatarSrc('/a.png', 'not a url')).toBeUndefined();
-    expect(avatarSrc(undefined, 'wss://omadia.test')).toBeUndefined();
+    expect(avatarSrc(undefined, 'wss://idaria.test')).toBeUndefined();
   });
 
   it('builds initials', () => {

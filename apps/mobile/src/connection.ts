@@ -6,7 +6,7 @@ import {
   type SessionPersistence,
   type WebSocketFactory,
   type WsLike,
-} from '@omadia/canvas-core';
+} from '@idaria/canvas-core';
 import type { AgentsFrame, AgentTurn } from './agents/protocol';
 import { uiLocale } from './agents/texts';
 import { requestAgentsOn, tapSocket, type WireTapHandlers } from './agents/wireTap';
@@ -42,7 +42,7 @@ type ReactNativeWebSocketConstructor = new (
 const ReactNativeWebSocket = WebSocket as unknown as ReactNativeWebSocketConstructor;
 
 const platformWebSocket: WebSocketFactory = (url, headers) => {
-  // React Native attaches the `omadia_session` cookie automatically from the
+  // React Native attaches the `idaria_session` cookie automatically from the
   // native cookie store (populated by the login fetch) on both iOS and Android.
   // Passing an explicit `Cookie` header here in ADDITION duplicates it, yielding
   // a malformed double-cookie header that the server rejects with 401. So we

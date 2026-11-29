@@ -4,7 +4,7 @@
  *  drift-prone logic (chart/progress/vector-path/timeline math, action payload
  *  shaping) is verified here; PrimitiveNode.tsx only maps these to RN views.
  *
- *  The desktop renderer (omadia-ui app/src/renderer/src/render) is the
+ *  The desktop renderer (idaria-ui app/src/renderer/src/render) is the
  *  reference; these helpers mirror its interpretation field-for-field so the
  *  two renderers stay in behavioural parity against the shared fixtures. */
 

@@ -3,7 +3,7 @@
  * directory, the speaker of an answer and `system` notices. The server stamps
  * the speaker and renders the notice; everything on the wire is untrusted
  * input here, so it is checked, capped and reduced to known fields before it
- * reaches a component. Port of omadia-ui `store/speakerView.ts`, free of `URL`
+ * reaches a component. Port of idaria-ui `store/speakerView.ts`, free of `URL`
  * (React Native's is incomplete) and of any RN import (runs under vitest).
  */
 import type { AgentDirectoryEntry, Speaker } from './protocol';

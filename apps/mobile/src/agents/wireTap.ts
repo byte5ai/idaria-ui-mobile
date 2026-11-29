@@ -1,6 +1,6 @@
 /**
- * The agent protocol on the socket, for what `@omadia/canvas-core` does not
- * carry yet (spec 2042 §5.14, omadia-ui `docs/protocol/1.0.md` §13):
+ * The agent protocol on the socket, for what `@idaria/canvas-core` does not
+ * carry yet (spec 2042 §5.14, idaria-ui `docs/protocol/1.0.md` §13):
  *
  * - `handshake_select` gets `clientFeatures: ['agents']` and the UI `locale`,
  *   so the server pushes the agent directory and renders its `system` notices
@@ -13,7 +13,7 @@
  * is. When canvas-core carries these natively, this file is deleted and the
  * three call sites in `connection.ts` go with it. Pure: no React Native import.
  */
-import type { WsLike } from '@omadia/canvas-core';
+import type { WsLike } from '@idaria/canvas-core';
 import { AGENTS_FEATURE, type AgentsFrame } from './protocol';
 
 export interface WireTapHandlers {
