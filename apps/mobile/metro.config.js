@@ -1,4 +1,4 @@
-// Metro config for the bun-workspace: bundle @omadia/canvas-core from source
+// Metro config for the bun-workspace: bundle @idaria/canvas-core from source
 // (TypeScript, NodeNext-style ".js" import specifiers) without a build step.
 const { getDefaultConfig } = require('expo/metro-config');
 const path = require('path');

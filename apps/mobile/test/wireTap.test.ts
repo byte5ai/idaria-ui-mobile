@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CanvasSocket, type ServerMessage, type WsLike } from '@omadia/canvas-core';
+import { CanvasSocket, type ServerMessage, type WsLike } from '@idaria/canvas-core';
 import type { AgentTurn } from '../src/agents/protocol';
 import {
   decorateOutgoing,

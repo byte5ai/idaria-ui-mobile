@@ -18,7 +18,7 @@ import {
   type PrimitiveJson,
 } from '../src/render/primitives';
 
-// The canonical fixtures synced from @omadia/canvas-core — the same set the
+// The canonical fixtures synced from @idaria/canvas-core — the same set the
 // parity contract validates against the schema. Reading them here proves the
 // mobile interpretation tracks the real protocol shapes, not a hand-copy.
 const fixturesDir = join(

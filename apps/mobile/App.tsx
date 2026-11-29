@@ -30,7 +30,7 @@ import {
   type ClientTurn,
   type ConnectionStatus,
   type ServerMessage,
-} from '@omadia/canvas-core';
+} from '@idaria/canvas-core';
 import { LinearGradient } from 'expo-linear-gradient';
 import {
   useFonts,
@@ -99,8 +99,8 @@ import {
 type Screen = 'url' | 'login' | 'canvas';
 
 /** Prefilled connection target — mirrors the desktop onboarding default and the
- *  local test middleware (Docker omadia-test on :8080). */
-const DEFAULT_WS_URL = 'ws://127.0.0.1:8080/omadia-ui/canvas';
+ *  local test middleware (Docker idaria-test on :8080). */
+const DEFAULT_WS_URL = 'ws://127.0.0.1:8080/idaria-ui/canvas';
 
 const newTurnId = () =>
   globalThis.crypto?.randomUUID?.() ??
@@ -543,7 +543,7 @@ export default function App(): React.JSX.Element {
           >
             <View style={styles.onboarding}>
               <Surface style={styles.onboardingCard} variant="raised">
-                <Text style={[heading, styles.heroTitle]}>Connect to Omadia Canvas</Text>
+                <Text style={[heading, styles.heroTitle]}>Connect to idaria Canvas</Text>
                 <Text style={[textSecondary, styles.heroText]}>
                   Enter the websocket endpoint for your canvas session.
                 </Text>
@@ -668,7 +668,7 @@ export default function App(): React.JSX.Element {
         >
           <View style={styles.screen}>
             <View style={styles.header}>
-              <Text style={[heading, styles.headerTitle]}>Omadia Canvas</Text>
+              <Text style={[heading, styles.headerTitle]}>idaria Canvas</Text>
               <Text style={[mono, textTertiary, styles.statusLine]}>
                 {status.state}
                 {status.detail ? ` · ${status.detail}` : ''}

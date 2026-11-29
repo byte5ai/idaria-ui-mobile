@@ -1,16 +1,16 @@
 /**
- * The agent part of the canvas wire (omadia-canvas-protocol/1.1, additive;
+ * The agent part of the canvas wire (idaria-canvas-protocol/1.1, additive;
  * spec 2042 §5.3, §5.14), as this client uses it. Wire copies of the server's
  * `AgentSpeaker` / `SystemSpeaker` / `SYSTEM_NOTICE_CODES` (kernel
- * `@omadia/plugin-api` speaker.ts, relayed by `@omadia/ui-channel`); the
- * shapes mirror omadia-ui `app/src/shared/protocol.ts` and `docs/protocol/1.0.md`
+ * `@idaria/plugin-api` speaker.ts, relayed by `@idaria/ui-channel`); the
+ * shapes mirror idaria-ui `app/src/shared/protocol.ts` and `docs/protocol/1.0.md`
  * §13. Everything arriving here is untrusted — read it through `speakerView`.
  *
- * `@omadia/canvas-core` does not carry these yet: its `parseServerMessage`
+ * `@idaria/canvas-core` does not carry these yet: its `parseServerMessage`
  * drops the `agents` frame, its `HandshakeSelect` cannot declare features and
  * its `ClientTurn` has no `agentId`. `wireTap.ts` bridges that on the socket.
  */
-import type { ClientTurn } from '@omadia/canvas-core';
+import type { ClientTurn } from '@idaria/canvas-core';
 
 /** Feature id negotiated in `serverFeatures` / `clientFeatures`. */
 export const AGENTS_FEATURE = 'agents';

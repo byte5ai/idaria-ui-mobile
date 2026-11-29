@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyServerMessage, initialCanvasState, type ServerMessage } from '@omadia/canvas-core';
+import { applyServerMessage, initialCanvasState, type ServerMessage } from '@idaria/canvas-core';
 import {
   coreMessage,
   initialAgentView,

@@ -1,12 +1,12 @@
 /**
- * Faithful port of the desktop native auth client (omadia-ui
+ * Faithful port of the desktop native auth client (idaria-ui
  * app/src/main/authApi.ts, issue #7) — the kernel's `/api/v1/auth/*` surface.
  * Electron-free by design, so it runs unchanged under React Native. The canvas
- * WebSocket upgrade requires an `omadia_session` cookie; we acquire it via the
+ * WebSocket upgrade requires an `idaria_session` cookie; we acquire it via the
  * password provider and pass it as the WS `Cookie` header. No embedded web view.
  */
 
-export const SESSION_COOKIE = 'omadia_session';
+export const SESSION_COOKIE = 'idaria_session';
 
 export interface AuthProvider {
   id: string;
@@ -19,7 +19,7 @@ export interface AuthDiscovery {
   setupRequired: boolean;
 }
 
-/** ws(s)://host/omadia-ui/canvas → http(s)://host — the auth API lives on the
+/** ws(s)://host/idaria-ui/canvas → http(s)://host — the auth API lives on the
  *  same middleware origin as the canvas WS (path stripped, port preserved). */
 export function httpOriginFromWs(wsUrl: string): string {
   const match = /^wss?:\/\/[^/]+/.exec(wsUrl.trim());
@@ -61,7 +61,7 @@ function readSetCookie(headers: Headers): string[] {
   return joined ? joined.split(/,(?=[^ ;]+=)/) : [];
 }
 
-/** Pull `omadia_session=…` out of the Set-Cookie header(s). */
+/** Pull `idaria_session=…` out of the Set-Cookie header(s). */
 function sessionFromSetCookie(headers: Headers): string | null {
   for (const raw of readSetCookie(headers)) {
     const match = new RegExp(`${SESSION_COOKIE}=[^;,\\s]+`).exec(raw);
@@ -72,7 +72,7 @@ function sessionFromSetCookie(headers: Headers): string | null {
 
 /**
  * POST {email, password} to the password provider; return the
- * `omadia_session=…` cookie on success. Throws a user-facing message on failure.
+ * `idaria_session=…` cookie on success. Throws a user-facing message on failure.
  */
 export async function loginWithPassword(
   origin: string,

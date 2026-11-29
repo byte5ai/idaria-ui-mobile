@@ -5,7 +5,7 @@
  * it reads the same server messages, never invents a speaker, and never picks
  * an agent.
  */
-import type { ServerMessage } from '@omadia/canvas-core';
+import type { ServerMessage } from '@idaria/canvas-core';
 import {
   AGENTS_FEATURE,
   type AgentDirectoryEntry,
